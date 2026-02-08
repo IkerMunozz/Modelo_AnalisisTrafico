@@ -1,0 +1,19 @@
+.venv/
+*.pyc
+__pycache__/
+.idea/
+*.csv
+
+# YOLO / ML datasets and outputs
+backend/dataset_yolo/
+backend/imgs/
+backend/runs/
+backend/results/
+
+# Large artifacts
+*.pt
+*.csv
+
+# Python
+__pycache__/
+*.pyc

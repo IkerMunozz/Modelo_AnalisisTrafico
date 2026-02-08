@@ -1,0 +1,119 @@
+/* Reset y tipografía */
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+}
+
+h1 {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(90deg, #020617, #1e293b);
+  border-bottom: 1px solid #1e293b;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: #f8fafc;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin: 20px 0 10px 20px;
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly; 
+  padding: 10px 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 15px;
+  text-align: center;
+  font-size: 1.05rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+  background: #1e293b;
+}
+
+.card span {
+  display: block;
+  margin-top: 8px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #22c55e;
+}
+
+ul {
+  list-style: none;
+  padding: 0 10px;
+  max-height: 25vh; 
+  overflow: hidden; 
+}
+
+li {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#risks li {
+  border-left: 5px solid #ef4444;
+  color: #fecaca;
+  background: #1f0a0a;
+}
+
+.risk-low {
+  color: #22c55e !important;
+}
+
+.risk-medium {
+  color: #facc15 !important;
+}
+
+.risk-high {
+  color: #ef4444 !important;
+}
+
+.footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8rem;
+  color: #64748b;
+  border-top: 1px solid #1e293b;
+}
+
+
+
+

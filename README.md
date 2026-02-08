@@ -4,12 +4,12 @@ Sistema de detección y análisis de vehículos en imágenes aéreas usando YOLO
 
 ## Instalación
 ```bash
-pip install -r requirements.txt
+pip install ultralytics
 ```
 
 ## Uso
 ```bash
-python analyze_traffic.py
+python metricas.py
 ```
 
 Los resultados se guardan en `results/` con imágenes procesadas, JSONs con métricas y CSV resumen.
